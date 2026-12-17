@@ -1,6 +1,6 @@
 {
   "name": "decky-native-home",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "Native Steam Deck Home with game logos, quick actions, seamless game page transition, and CSS Loader theme adaptation",
   "type": "module",
   "scripts": {
@@ -11,6 +11,7 @@
     "check:hltb": "vitest run --config vitest.live.config.ts"
   },
   "license": "MIT",
+  "repository": "https://github.com/qualbyyy/decky-native-home",
   "devDependencies": {
     "@decky/rollup": "^1.0.2",
     "@decky/ui": "^4.12.1",
